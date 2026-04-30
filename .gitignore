@@ -1,0 +1,6 @@
+data/
+*.sqlite
+*.sqlite3
+config.php
+*.log
+.env
